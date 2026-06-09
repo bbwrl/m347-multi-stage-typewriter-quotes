@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #000;
+  color: #d0d0d0;
+  font-family: 'Courier New', Courier, monospace;
+  overflow: hidden;
+}
+
+.screen {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+.quote {
+  font-size: clamp(1.6rem, 4vw, 3rem);
+  line-height: 1.4;
+  color: #c8c8c8;
+  max-width: 60rem;
+  min-height: 8rem;
+}
+
+/* blinkender Cursor */
+.cursor {
+  display: inline-block;
+  width: 0.6ch;
+  margin-left: 0.1ch;
+  color: #888;
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.author {
+  margin-top: 2.5rem;
+  font-size: clamp(0.9rem, 1.6vw, 1.2rem);
+  color: #6a6a6a;
+  letter-spacing: 0.05em;
+  min-height: 1.5rem;
+}
